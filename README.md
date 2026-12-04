@@ -36,7 +36,7 @@ My best work ships under **[MintFlow Technologies](https://mintflow.dev)**, the 
 | :-- | :-- | :-- | :-- |
 | **UniBEV** | Full Universe explorer (basically, google earth for the entire known universe). For iPad, iPhone & Mac, optimized for apple pencil. | Currently Undisclosed | 🔜 Coming soon · 🔒 Proprietary |
 | **[FireMoon Harness](https://firemoon.mintflow.dev)** | A blazingly fast, fully featured, highly curated agent harness. | Tauri · Rust · React · SwiftUI | 🔜 Coming soon · 🔒 Proprietary |
-| **[Chlorine](https://firemoon.mintflow.dev)** | "Grok bot / Dot / Muse"-like assistant, but optionally fully local. Apple devices only, primarily windows hosted. FireMoon plans & backend extension. | Rust · SwiftUI | 🔜 Coming soon · 🔒 Proprietary |
+| **Chlorine** | "Grok bot / Dot / Muse"-like assistant, but optionally fully local. Apple devices only, primarily windows hosted. FireMoon plans & backend extension. | Rust · SwiftUI | 🔜 Coming soon · 🔒 Proprietary |
 | **[Murmur](https://murmur.mintflow.dev)** | Talk, and get organized notes back. Hit a shortcut, ramble, and get a clean, titled Markdown note. All the AI runs locally, because your 2 a.m. ideas are nobody's business. | Tauri · SwiftUI · local AI | 🔜 Paused · 🔒 Temporarily Closed source |
 | **Seagull** | Debloated, faster, sleeker VS Code fork. | Electron · TS | 🔜 Paused · 🔒 Temporarily Closed source |
 
