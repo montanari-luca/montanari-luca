@@ -34,22 +34,14 @@ My best work ships under **[MintFlow Technologies](https://mintflow.dev)**, the 
 
 | Project | What it does | Built with | Status |
 | :-- | :-- | :-- | :-- |
-| **[Murmur](https://murmur.mintflow.dev)** | Talk, and get organized notes back. Hit a shortcut, ramble, and get a clean, titled Markdown note. All the AI runs locally, because your 2 a.m. ideas are nobody's business. | Tauri · SwiftUI · local AI | 🔜 Coming soon · 🔒 Temporarily Closed source |
+| **UniBEV** | Full Universe explorer (basically, google earth for the entire known universe). | Currently Undisclosed | 🔜 Coming soon · 🔒 Proprietary |
 | **[FireMoon Harness](https://firemoon.mintflow.dev)** | A blazingly fast, fully featured, highly curated agent harness. | Tauri · Rust · React · SwiftUI | 🔜 Coming soon · 🔒 Proprietary |
-| **Seagull** | Debloated, faster, sleeker VS Code fork. | Electron · TS | 🔜 Coming soon · 🔒 Temporarily Closed source |
+| **[Chlorine](https://firemoon.mintflow.dev)** | "Grok bot / Dot / Muse"-like assistant, but optionally fully local. Apple devices only, primarily windows hosted. FireMoon plans & backend extension. | Rust · SwiftUI | 🔜 Coming soon · 🔒 Proprietary |
+| **[Murmur](https://murmur.mintflow.dev)** | Talk, and get organized notes back. Hit a shortcut, ramble, and get a clean, titled Markdown note. All the AI runs locally, because your 2 a.m. ideas are nobody's business. | Tauri · SwiftUI · local AI | 🔜 Paused · 🔒 Temporarily Closed source |
+| **Seagull** | Debloated, faster, sleeker VS Code fork. | Electron · TS | 🔜 Paused · 🔒 Temporarily Closed source |
 
 <sub>Conbind is an independent fork of <a href="https://github.com/Xoshbin">Xoshbin</a>'s Asyar.</sub>
 <sub>Peppermint is an independent fork of <a href="https://github.com/zen-browser/desktop">Zen Browser</a>.</sub>
-
-### Current priorities - Might change if you [ask me](luca@mintflow.dev)
-
-| Project          | Priority |
-|------------------|----------|
-| FMH              | Max      |
-| BluePhoenix v2.3 | Med      |
-| Peppermint v4    | Med      |
-| Seagull          | Low      |
-| Murmur           | Low      |
 
 
 #### FireMoon Harness is my biggest and most ambitious project ever so far. It will probably come out around mid-end November.
