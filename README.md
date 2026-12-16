@@ -13,9 +13,11 @@
 
 ---
 
-#### The biggest thing I’ve learned making products is this equation: Polishing & Testing Time ≈ 2x Building Time.
+#### The biggest thing I’ve learned making products is this equation: Polishing & Testing Time ≈ 2x Building Time. - Nov 2026
 
 > When you use LLMs to build, you can get a pretty massive project up and running in two weeks, which makes it way too tempting to just ship it right away. Lately, I’ve realized that a two-week build really needs another two to four weeks of testing and tweaking before it’s actually ready for v1.
+
+So, if you were wondering why I stopped releasing from Mid November, this is it, it's not just procrastination 😄
 
 ---
 
