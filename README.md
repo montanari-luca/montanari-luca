@@ -13,6 +13,12 @@
 
 ---
 
+> The biggest thing I’ve learned making products is this equation: Polishing & Testing Time ≈ 2x Building Time.
+
+When you use LLMs to build, you can get a pretty massive project up and running in two weeks, which makes it way too tempting to just ship it right away. Lately, I’ve realized that a two-week build really needs another two to four weeks of testing and tweaking before it’s actually ready for v1.
+
+---
+
 I make desktop and mobile apps that try to be fast, local-first, and nice to look at. Most of them start because some existing tool annoyed me just enough.
 
 My best work ships under **[MintFlow Technologies](https://mintflow.dev)**, the brand that keeps my projects in one place so they don't look like a pile of side projects. (They are a pile of side projects. They just have a logo now.)
