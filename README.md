@@ -25,7 +25,7 @@ I make desktop and mobile apps that try to be fast, local-first, and nice to loo
 
 My best work ships under **[MintFlow Technologies](https://mintflow.dev)**, the brand that keeps my projects in one place so they don't look like a pile of side projects. (They are a pile of side projects. They just have a logo now.)
 
-> 🧠 **Currently:** Building Emily & Preparing Peppermint v4
+> 🧠 **Currently:** Building Mint & Preparing Peppermint v4
 
 ## 🚀 Projects
 
@@ -42,7 +42,7 @@ My best work ships under **[MintFlow Technologies](https://mintflow.dev)**, the 
 
 | Project | What it does | Built with | Status |
 | :-- | :-- | :-- | :-- |
-| **Codename Emily** | Name will be revealed soon, still working on it. "Grok bot / Dot / Muse"-like assistant, but optionally fully local. Apple devices only, primarily windows hosted. FireMoon plans & backend extension. | Rust · SwiftUI | 🔜 Coming soon · 🔒 Proprietary |
+| **Mint** (Project Nightlight) | Name will be revealed soon, still working on it. "Grok bot / Dot / Muse"-like assistant, but optionally fully local. Apple devices only, primarily windows hosted. FireMoon plans & backend extension. | Rust · SwiftUI | 🔜 Coming soon · 🔒 Proprietary |
 | **UniBEV** | Full Universe explorer (basically, google earth for the entire known universe). For iPad, iPhone & Mac, optimized for apple pencil. | Currently Undisclosed | 🔜 Coming soon · 🔒 Proprietary |
 | **[FireMoon Harness](https://firemoon.mintflow.dev)** | A blazingly fast, fully featured, highly curated agent harness. | Tauri · Rust · React · SwiftUI | 🔜 Coming soon · 🔒 Proprietary |
 | **[Murmur](https://murmur.mintflow.dev)** | Talk, and get organized notes back. Hit a shortcut, ramble, and get a clean, titled Markdown note. All the AI runs locally, because your 2 a.m. ideas are nobody's business. | Tauri · SwiftUI · local AI | 🔜 Paused · 🔒 Temporarily Closed source |
