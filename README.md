@@ -33,10 +33,10 @@ My best work ships under **[MintFlow Technologies](https://mintflow.dev)**, the 
 
 | Project | What it does | Built with | Status |
 | :-- | :-- | :-- | :-- |
+| **[Sting](https://mintflow.dev/Sting)** | A mail client for Mac, Windows and Linux, made for business mail on your own domain. | Tauri · Rust | ✅ Mantained · 🔒 Proprietary |
 | **[BluePhoenix](https://github.com/montanari-luca/BluePhoenix-v2)** | All your projects in one calm place: live git state, one-click builds and editors, to-dos, time tracking and AI helpers. Desktop + iPhone, synced to *your own* database. | Tauri · Rust · React · SwiftUI | ✅ Mantained |
 | **[Peppermint](https://github.com/montanari-luca/Peppermint)** | A performant, productive Firefox-based browser. Built for focus, convenience & speed. | C++ · JS | ✅ Mantained |
 | **[Conbind](https://github.com/montanari-luca/Conbind)** | Everything Raycast does, minus the bloat, the account and the subscription. A native, open-source, cross-platform launcher with AI agents, MCP, clipboard history and window management. | Tauri · Rust · Svelte | ✅ Partially Mantained |
-| **[Dolphin Pod](https://github.com/montanari-luca/Dolphin-Pod)** | Discord, except every member of the server is an LLM. Chats, roles and specialist agents, each with its own provider and model, local or cloud. | Tauri · React · SwiftUI · NeonDB | ✅ Partially Mantained |
 
 ### Currently Building
 
