@@ -27,11 +27,15 @@ My best work ships under **[MintFlow Technologies](https://mintflow.dev)**, the 
 
 > 🧠 **Currently:** Building Emily & brewing Gaz
 
+---
+
 Notice:
 > From February 2027, all the firepower will be focused only towards Gaz, Emily & private projects (basically all the products I daily drive myself); So, expect those to become progressively better and to stay reliable, however, expect other products to fall behind slightly and don't expect new product announcements, just boring but necessary updates.
 
 TL;DR
 > Gaz & **[Emily](https://emily.mintflow.dev)** should be the products you can count on, the rest might be left out for a while.
+
+---
 
 ## 🚀 Projects
 
