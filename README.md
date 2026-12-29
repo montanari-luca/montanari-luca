@@ -56,8 +56,8 @@ TL;DR
 | **Gaz Browser** | Peppermint's successor. even faster, lighter, sleeker. less privacy focused and finally ai-native. no longer desktop only, all platforms supported. Sting and Emily integrated. less useless features, more powerful ones. | Rust · C++ | 🔜 Coming soon · 🔒 Proprietary; Might become open source |
 | **UniBEV** | Full Universe explorer (basically, google earth for the entire known universe). For iPad, iPhone & Mac, optimized for apple pencil. | Currently Undisclosed | 🔜 Coming soon · 🔒 Proprietary |
 | **[FireMoon Harness](https://firemoon.mintflow.dev)** | A blazingly fast, fully featured, highly curated agent harness. | Tauri · Rust · React · SwiftUI | 🔜 Coming soon · 🔒 Proprietary |
-| **Murmur** | Talk, and get organized notes back. Hit a shortcut, ramble, and get a clean, titled Markdown note. All the AI runs locally, because your 2 a.m. ideas are nobody's business. | Tauri · SwiftUI · local AI | 🔜 Paused · 🔒 Temporarily Closed source |
-| **Seagull** | Debloated, faster, sleeker VS Code fork. | Electron · TS | 🔜 Paused · 🔒 Temporarily Closed source |
+| **-Murmur-** | Talk, and get organized notes back. Hit a shortcut, ramble, and get a clean, titled Markdown note. All the AI runs locally, because your 2 a.m. ideas are nobody's business. | Tauri · SwiftUI · local AI | 🔜 Paused · 🔒 Temporarily Closed source |
+| **-Seagull-** | Debloated, faster, sleeker VS Code fork. | Electron · TS | 🔜 Paused · 🔒 Temporarily Closed source |
 
 <sub>Conbind is an independent fork of <a href="https://github.com/Xoshbin">Xoshbin</a>'s Asyar.</sub>
 <sub>Peppermint is an independent fork of <a href="https://github.com/zen-browser/desktop">Zen Browser</a>.</sub>
