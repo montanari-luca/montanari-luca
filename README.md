@@ -46,7 +46,6 @@ TL;DR
 | **Gaz Browser** | Peppermint's successor. Faster, lighter, sleeker. Slightly less privacy focused and finally ai-native. No longer desktop only, all platforms supported, including mobile. Sting and Emily integrated (soon). | Rust · C++ | ✅ Mantained |
 | **[Sting](https://mintflow.dev/Sting)** | A mail client for Mac, Windows and Linux, made for business mail on your own domain. | Tauri · Rust | ✅ Mantained · 🔒 Proprietary |
 | **[BluePhoenix](https://github.com/montanari-luca/BluePhoenix-v2)** | All your projects in one calm place: live git state, one-click builds and editors, to-dos, time tracking and AI helpers. Desktop + iPhone, synced to *your own* database. | Tauri · Rust · React · SwiftUI | ✅ Mantained |
-| **[Peppermint](https://github.com/montanari-luca/Peppermint)** | A performant, productive Firefox-based browser. Built for focus, convenience & speed. | C++ · JS | ✅ Mantained |
 | **[Conbind](https://github.com/montanari-luca/Conbind)** | Everything Raycast does, minus the bloat, the account and the subscription. A native, open-source, cross-platform launcher with AI agents, MCP, clipboard history and window management. | Tauri · Rust · Svelte | ✅ Partially Mantained |
 
 ### Currently Building
