@@ -43,6 +43,7 @@ TL;DR
 
 | Project | What it does | Built with | Status |
 | :-- | :-- | :-- | :-- |
+| **Gaz Browser** | Peppermint's successor. Faster, lighter, sleeker. Slightly less privacy focused and finally ai-native. No longer desktop only, all platforms supported, including mobile. Sting and Emily integrated (soon). | Rust · C++ | ✅ Mantained |
 | **[Sting](https://mintflow.dev/Sting)** | A mail client for Mac, Windows and Linux, made for business mail on your own domain. | Tauri · Rust | ✅ Mantained · 🔒 Proprietary |
 | **[BluePhoenix](https://github.com/montanari-luca/BluePhoenix-v2)** | All your projects in one calm place: live git state, one-click builds and editors, to-dos, time tracking and AI helpers. Desktop + iPhone, synced to *your own* database. | Tauri · Rust · React · SwiftUI | ✅ Mantained |
 | **[Peppermint](https://github.com/montanari-luca/Peppermint)** | A performant, productive Firefox-based browser. Built for focus, convenience & speed. | C++ · JS | ✅ Mantained |
@@ -53,7 +54,6 @@ TL;DR
 | Project | What it does | Built with | Status |
 | :-- | :-- | :-- | :-- |
 | **[Emily](https://emily.mintflow.dev)** (Project Nightlight) | "Grok bot / Dot / Muse"-like assistant, but optionally fully local. Apple devices only, primarily windows hosted. FireMoon plans & backend extension. | Rust · SwiftUI | 🔜 Coming soon · 🔒 Proprietary; Might become open source |
-| **Gaz Browser** | Peppermint's successor. even faster, lighter, sleeker. less privacy focused and finally ai-native. no longer desktop only, all platforms supported. Sting and Emily integrated. less useless features, more powerful ones. | Rust · C++ | 🔜 Coming soon · 🔒 Proprietary; Might become open source |
 | **UniBEV** | Full Universe explorer (basically, google earth for the entire known universe). For iPad, iPhone & Mac, optimized for apple pencil. | Currently Undisclosed | 🔜 Coming soon · 🔒 Proprietary |
 | **[FireMoon Harness](https://firemoon.mintflow.dev)** | A blazingly fast, fully featured, highly curated agent harness. | Tauri · Rust · React · SwiftUI | 🔜 Coming soon · 🔒 Proprietary |
 | ~Murmur~ | Talk, and get organized notes back. Hit a shortcut, ramble, and get a clean, titled Markdown note. All the AI runs locally, because your 2 a.m. ideas are nobody's business. | Tauri · SwiftUI · local AI | 🔜 Paused · 🔒 Temporarily Closed source |
